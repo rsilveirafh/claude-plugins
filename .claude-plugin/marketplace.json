@@ -36,6 +36,16 @@
       "description": "Busca de emprego com o perfil-verdade como fonte única: /emprego:perfil monta e mantém os fatos da carreira; buscar, triar, candidatar, entrevista e retro só usam o que está lá. O agente propõe, você decide e envia",
       "category": "produtividade",
       "homepage": "https://github.com/rsilveirafh/emprego"
+    },
+    {
+      "name": "99freelas",
+      "source": {
+        "source": "github",
+        "repo": "rsilveirafh/99freelas"
+      },
+      "description": "Freela no 99freelas sem garimpar projeto um por um: /99freelas:coletar lê a listagem pública, dá nota de 0 a 10 com base no seu perfil e registra tudo; /99freelas:propor escreve valor, prazo e texto só com fatos seus. O agente propõe, você decide e envia",
+      "category": "produtividade",
+      "homepage": "https://github.com/rsilveirafh/99freelas"
     }
   ]
 }
