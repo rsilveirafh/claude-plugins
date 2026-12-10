@@ -18,12 +18,12 @@
       "homepage": "https://github.com/rsilveirafh/banca-simulada"
     },
     {
-      "name": "pessoal",
+      "name": "memoria",
       "source": {
         "source": "github",
         "repo": "rsilveirafh/memoria-skills"
       },
-      "description": "Vault Markdown como memória com portão humano: o agente propõe (/pessoal:consolidar, /pessoal:assimilar, /pessoal:sonhar), você revisa, e só /pessoal:gravar aplica; /pessoal:bomdia resume e-mails, agenda e tarefas do dia. Antes se chamava memoria",
+      "description": "Vault Markdown como memória com portão humano: o agente propõe (/memoria:consolidar, /memoria:assimilar, /memoria:sonhar), você revisa, e só /memoria:gravar aplica; /memoria:bomdia resume e-mails, agenda e tarefas do dia",
       "category": "produtividade",
       "homepage": "https://github.com/rsilveirafh/memoria-skills"
     },
